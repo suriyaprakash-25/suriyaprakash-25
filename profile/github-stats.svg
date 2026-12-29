@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">SURIYA PRAKASH R M&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Commits  (last year) : 1662, Total PRs: 80</desc>
+        <desc id="descId">Total Commits  (last year) : 1696, Total PRs: 80</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 132.8001851769908;
+        stroke-dashoffset: 128.5902671899292;
       }
     }
   
